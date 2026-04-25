@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import { useWeatherContext } from '../context/WeatherContext';
-import { fetchWeatherByCity, fetchWeatherByCoords } from '../services/weatherAPI';
+import { fetchWeatherByCity, fetchWeatherByCoords } from '../services/weatherApi';
 
 export const useWeather = () => {
   const { setWeatherData, setLoading, setError, addToHistory } = useWeatherContext();
